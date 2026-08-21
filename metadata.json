@@ -1,0 +1,10 @@
+{
+  "name": "Speak Up",
+  "description": "Learn English Anytime, Anywhere - AI-powered English speaking coach with Toastmasters Table Topics, Word of the Day, Word Garden, dynamic scenarios, real-time feedback, and gamified progress.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
